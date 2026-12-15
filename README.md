@@ -1,2 +1,2 @@
 # MyFullstack
-NestJS, NextJS, Kotlin Native
+NestJS, Next JS, Kotlin Native, PostgreSQL
